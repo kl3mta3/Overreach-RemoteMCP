@@ -1,0 +1,17 @@
+bin/
+obj/
+dist/
+*.user
+publish/
+packages/
+*.pfx
+server.pfx
+settings.json
+startup-error.txt
+test-results.txt
+instance.lock
+.vs/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
